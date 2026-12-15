@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\EsameFinale\EsameFinale\Dtos\LibriNoleggiatiDto.cs" Link="Dtos\LibriNoleggiatiDto.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Models\Libri.cs" Link="Models\Libri.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Models\Noleggi.cs" Link="Models\Noleggi.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Models\NoleggioLibri.cs" Link="Models\NoleggioLibri.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Models\Utenti.cs" Link="Models\Utenti.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Services\DbService.cs" Link="Services\DbService.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Services\LibriService.cs" Link="Services\LibriService.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Services\NoleggiService.cs" Link="Services\NoleggiService.cs" />
+    <Compile Include="..\..\EsameFinale\EsameFinale\Services\UtentiService.cs" Link="Services\UtentiService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Dtos\" />
+    <Folder Include="Models\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.100" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
